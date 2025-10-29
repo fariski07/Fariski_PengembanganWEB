@@ -1,0 +1,12 @@
+{
+  "name": "halo-user",
+  "version": "1.0.0",
+  "description": "ini adalah halo-user pertama saya",
+  "license": "ISC",
+  "author": "fariski",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
